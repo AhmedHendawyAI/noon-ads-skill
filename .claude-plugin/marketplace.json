@@ -1,0 +1,7 @@
+{
+  "name": "noon-ads",
+  "owner": { "name": "Ahmed Adly Hendawy", "url": "https://github.com/a7aadly1987-hub" },
+  "plugins": [
+    { "name": "noon-ads", "source": "./", "description": "noon Ads playbook for noon.com sellers (UAE / KSA / Egypt)." }
+  ]
+}

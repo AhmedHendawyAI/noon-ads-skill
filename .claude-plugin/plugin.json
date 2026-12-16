@@ -1,0 +1,9 @@
+{
+  "name": "noon-ads",
+  "version": "1.0.0",
+  "description": "noon Ads playbook for noon.com sellers (UAE / KSA / Egypt): first-price bid math, bidding modes, top-of-search caps, target harvesting and negatives in Arabic + English, budget moves.",
+  "author": { "name": "Ahmed Adly Hendawy", "url": "https://github.com/a7aadly1987-hub" },
+  "homepage": "https://github.com/a7aadly1987-hub/noon-ads-skill",
+  "license": "MIT",
+  "keywords": ["noon", "noon-ads", "ppc", "mena", "uae", "saudi", "egypt", "arabic", "claude-skill"]
+}
