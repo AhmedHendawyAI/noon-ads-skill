@@ -36,7 +36,7 @@ This skill makes Claude do the bid math first, then run the weekly harvest-and-n
 
 **Claude Code (plugin):**
 ```
-/plugin marketplace add a7aadly1987-hub/noon-ads-skill
+/plugin marketplace add AhmedHendawyAI/noon-ads-skill
 /plugin install noon-ads@noon-ads
 ```
 
@@ -88,7 +88,7 @@ skills/noon-ads/
 
 ## 🤝 Related
 
-- [amazon-ads-mena-skill](https://github.com/a7aadly1987-hub/amazon-ads-mena-skill) — the same approach for amazon.eg / .sa / .ae
+- [amazon-ads-mena-skill](https://github.com/AhmedHendawyAI/amazon-ads-mena-skill) — the same approach for amazon.eg / .sa / .ae
 
 ---
 

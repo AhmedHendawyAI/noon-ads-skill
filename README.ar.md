@@ -27,7 +27,7 @@
 
 **Claude Code:**
 ```
-/plugin marketplace add a7aadly1987-hub/noon-ads-skill
+/plugin marketplace add AhmedHendawyAI/noon-ads-skill
 /plugin install noon-ads@noon-ads
 ```
 
